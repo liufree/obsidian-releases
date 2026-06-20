@@ -1,0 +1,19 @@
+community-plugins.json
+  s_4572bc90c64f5e::t_f4b42cf1a12852 34714-34720
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "559550597ad0586a09a2697d8ca3d0c91a1ff081",
+  "prompts": {},
+  "sessions": {
+    "s_4572bc90c64f5e": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_11a518433ffewTJCh1xGRLFnZg",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "liufree <liufreeo@gmail.com>"
+    }
+  }
+}
