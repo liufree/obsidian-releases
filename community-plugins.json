@@ -34711,5 +34711,12 @@
     "author": "Avni Bilgin",
     "description": "Sets the left and right sidebar widths per note based on frontmatter properties or tags. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "avnibilgin/custom-sidebar-width"
+  },
+  {
+    "id": "ai-cloze-review",
+    "name": "AI Cloze Review",
+    "author": "OpenCode",
+    "description": "AI-powered cloze deletion review - generate fill-in-the-blank content and review interactively.",
+    "repo": "liufree/ai-cloze-review"
   }
 ]
