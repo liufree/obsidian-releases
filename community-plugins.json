@@ -34715,7 +34715,7 @@
   {
     "id": "ai-cloze-review",
     "name": "AI Cloze Review",
-    "author": "OpenCode",
+    "author": "liufree",
     "description": "AI-powered cloze deletion review - generate fill-in-the-blank content and review interactively.",
     "repo": "liufree/ai-cloze-review"
   }
